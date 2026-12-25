@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="손준혁 — AI Software Engineer. 통계에서 시작해, AI 서비스의 전 과정을 설계합니다">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', 'Segoe UI', sans-serif; }
+    .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace; }
+    .signal-flow {
+      stroke-dasharray: 8 16;
+      animation: flow 4.5s linear infinite;
+    }
+    .live-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse 3.2s ease-in-out infinite;
+    }
+    @keyframes flow {
+      from { stroke-dashoffset: 48; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; transform: scale(1); }
+      50% { opacity: 0; transform: scale(2.1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-flow, .live-ring { animation: none; }
+      .live-ring { opacity: 0; }
+    }
+  </style>
+
+  <!-- Frame -->
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+
+  <!-- Left Editorial Column -->
+  <text x="48" y="54" class="mono" font-size="18" font-weight="700" letter-spacing="1.5" fill="#2563EB">AI SOFTWARE ENGINEER</text>
+  <line x1="48" y1="72" x2="616" y2="72" stroke="#E5E7EB" stroke-width="1.5"/>
+
+  <text x="48" y="148" class="sans" font-size="62" font-weight="800" fill="#111827">손준혁</text>
+  <text x="244" y="146" class="sans" font-size="24" font-weight="400" fill="#4B5563">/ JoonHyuk Son</text>
+  <text x="48" y="196" class="sans" font-size="24" font-weight="500" fill="#374151">통계에서 시작해, AI 서비스의 전 과정을 설계합니다</text>
+
+  <line x1="48" y1="228" x2="616" y2="228" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="48" y="266" class="mono" font-size="18" font-weight="600" fill="#111827">Backend · Frontend · Data Pipelines · MLOps</text>
+
+  <!-- Subtle Column Divider -->
+  <line x1="648" y1="40" x2="648" y2="260" stroke="#E5E7EB" stroke-width="1.5"/>
+
+  <!-- Right Trajectory Graphic: Stats -> Data -> Backend -> AI SW (Vertically Centered) -->
+  <g transform="translate(664, 84)">
+    <!-- Base trajectory line -->
+    <path d="M 30 112 L 155 86 L 285 60 L 425 28" fill="none" stroke="#D0D7DE" stroke-width="2"/>
+    <!-- Subtle animated signal along full trajectory -->
+    <path d="M 30 112 L 155 86 L 285 60 L 425 28" fill="none" stroke="#2563EB" stroke-width="2" opacity="0.45" class="signal-flow"/>
+    <!-- Highlighted latest leg -->
+    <path d="M 285 60 L 425 28" fill="none" stroke="#2563EB" stroke-width="3"/>
+
+    <!-- Node 1: Stats -->
+    <circle cx="30" cy="112" r="7" fill="#FFFFFF" stroke="#4B5563" stroke-width="2.5"/>
+    <text x="30" y="90" class="mono" font-size="18" text-anchor="middle" fill="#4B5563">Stats</text>
+
+    <!-- Node 2: Data -->
+    <circle cx="155" cy="86" r="7" fill="#FFFFFF" stroke="#4B5563" stroke-width="2.5"/>
+    <text x="155" y="64" class="mono" font-size="18" text-anchor="middle" fill="#4B5563">Data</text>
+
+    <!-- Node 3: Backend -->
+    <circle cx="285" cy="60" r="8" fill="#FFFFFF" stroke="#111827" stroke-width="2.5"/>
+    <text x="285" y="38" class="mono" font-size="18" font-weight="600" text-anchor="middle" fill="#111827">Backend</text>
+
+    <!-- Node 4: AI SW (Current) -->
+    <rect x="372" y="4" width="120" height="48" rx="24" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+    <circle cx="398" cy="28" r="6" fill="#2563EB" class="live-ring"/>
+    <circle cx="398" cy="28" r="6" fill="#2563EB"/>
+    <text x="416" y="34" class="mono" font-size="19" font-weight="700" fill="#2563EB">AI SW</text>
+  </g>
+</svg>
